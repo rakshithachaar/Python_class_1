@@ -10,8 +10,8 @@ conn=mysql.connector.connect(
 cursor=conn.cursor()
 
 id=int(input("Enter your id:"))
-name=input("Enter your name:")
-rest_name=input("Enter your rest name:")
+name=input("Enter food name:")
+rest_name=input("Enter your restaurant name:")
 
 query2="insert into items(id,name,rname) values(%s,%s,%s)"
 value=(id,name,rest_name)
